@@ -1,3 +1,4 @@
-Overview : Project ini berfokus pada analisis performa jaringan seluler menggunakan dataset yang berisi metrik kualitas jaringan, seperti kekuatan sinyal, latensi, kecepatan unduh dan unggah, serta jenis teknologi jaringan (3G, 4G, dan 5G). Data diproses menggunakan SQL untuk melakukan data cleaning, transformasi, dan analisis, kemudian divisualisasikan dalam dashboard interaktif menggunakan Tableau. Dashboard ini dirancang untuk membantu memantau performa jaringan, mengidentifikasi tren kualitas layanan, serta memberikan insight yang dapat mendukung evaluasi dan pengambilan keputusan berbasis data.
-Tools : MySQL, Tableau
-Dataset : https://www.kaggle.com/datasets/suraj520/cellular-network-analysis-dataset
+Project ini bertujuan menganalisis perkembangan pandemi COVID-19 menggunakan data publik untuk menghasilkan insight yang informatif melalui dashboard interaktif menggunakan Tableau. Proses analisis mencakup data cleaning, eksplorasi data, serta visualisasi tren kasus terkonfirmasi, pasien sembuh, angka kematian, dan distribusi kasus berdasarkan wilayah. Dashboard dirancang agar pengguna dapat memantau perkembangan pandemi dengan lebih mudah, mengidentifikasi pola penyebaran, serta mendukung pengambilan keputusan berbasis data.
+Tools : Excel, Tableau 
+
+Dataset : https://www.kaggle.com/datasets/hendratno/covid19-indonesia
